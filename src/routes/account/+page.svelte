@@ -6,6 +6,7 @@
   let pass = $state("")
   let remember_me = $state(false)
 </script>
+{#if !$session.isPending}
     <div>
       {#if $session.data}
         <div>
@@ -34,3 +35,4 @@
         </button>
       {/if}
     </div>
+  {/if}
