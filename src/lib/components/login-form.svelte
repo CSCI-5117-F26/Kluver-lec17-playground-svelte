@@ -1,6 +1,5 @@
 <script lang="ts">
-	import * as Card from "#lib/components/ui/card/index.js";
-	import { Button, buttonVariants } from "#lib/components/ui/button/index.js";
+	import { Button} from "#lib/components/ui/button/index.js";
 	import { FieldGroup, Field, FieldLabel, FieldDescription } from "#lib/components/ui/field/index.js";
 	import { Input } from "#lib/components/ui/input/index.js";
 
