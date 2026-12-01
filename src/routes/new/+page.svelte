@@ -1,3 +1,7 @@
+<script>
+	import SoundEditor from "#lib/components/sound_editor.svelte";
+
+</script>
 <main>
-<h1>new item content</h1>
+<SoundEditor/>
 </main>

@@ -79,8 +79,8 @@
         border: 1px solid black;
         position: relative;
         cursor: pointer;
-        width: 1em;
-        height: 1em;
+        width: 2.5em;
+        height: 2.5em;
     }
     .hover {
         display: none;
