@@ -23,7 +23,7 @@ export const load: LayoutServerLoad = async ({ params }) => {
 	const board = database.collection('boards');
 	let the_board = null;
 	if(user) {
-		the_board = await board.findOne({ name: user.email });
+		the_board = await board.findOne({ user_id: user.id });
 	}
 	if(! the_board) {
 		the_board = {sounds:[]}
