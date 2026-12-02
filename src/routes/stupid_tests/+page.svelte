@@ -1,25 +1,39 @@
 <script>
-	let facts = $state([])
-
-    async function fetch_new_fact() {
-        try {
-            const result = await fetch("https://catfact.ninja/fact")
-            if (result.ok) {
-                const data = await result.json()
-                facts.push(data.fact)
-            } else {
-                alert("oh no it broke.")
-            }
-        } catch {
-            alert("oh no it super-broke.")
-        }
-    }
+	
 </script>
 
+<main class="">
+<div class="">
+    <code class="">&lt;input type="file"&gt;</code>
+    <input class="" type="file">
+</div>
 
-<ul>
-    {#each facts as fact}
-        <li>{fact}</li>        
-    {/each}    
-</ul>
-<button onclick={fetch_new_fact}>More facts tho</button>
+
+<div>
+    <code>&lt;input type="file" accept="image/*"&gt;</code>
+    <input type="file" accept="image/*">
+</div>
+
+
+<div>
+    <code>&lt;input type="file" accept="image/*" capture="user"&gt;</code>
+    <input type="file" accept="image/*" capture="user">
+</div>
+
+<div>
+    <code>&lt;input type="file" accept="image/*" capture="environment"&gt;</code>
+    <input type="file" accept="image/*" capture="environment">
+</div>
+
+</main>
+
+<style>
+    main div {
+        outline: 1px solid black;
+        padding: 1rem;
+
+        code {
+            display:block;
+        }
+    }
+</style>
