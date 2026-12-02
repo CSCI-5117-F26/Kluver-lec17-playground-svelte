@@ -30,7 +30,8 @@
 	{:else}
 		<a onclick={()=>{authClient.signOut(); goto(resolve("/"))}}>/logout</a> | 
 	{/if}
-	<a href="/stupid_tests">/stupid_tests</a>
+	<a href="/stupid_tests">/stupid_tests</a> | 
+	<a href="/camera_test">/camera_test</a>
 </nav>
 <main>
 	<div class="board">
